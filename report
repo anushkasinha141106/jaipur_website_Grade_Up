@@ -1,0 +1,63 @@
+From:
+Anushka Sinha
+IIIT PUNE, 2028
+
+To:
+Team Grade Up
+
+Subject: Submitting Tasks for the Web Development (SME) Internship Assignment.
+
+Here’s the deployed live version for the website (Task 3): https://jaipur-website-grade-up.vercel.app/
+
+Here’s the github link for the project: (Task 2)
+https://github.com/anushkasinha141106/jaipur_website_Grade_Up
+
+Here’s the brief: Task 1
+
+Website Goals/Objectives:
+
+The Website promoting Jaipur, Rajasthan will not just be serving as a luxury escape, but as a destination for cultural and experiential tourism. It focuses on showing the people, customs and traditions behind the familiar "postcard" image of palaces and forts. The main goals are to inform visitors before they travel, grow respect for local crafts and heritage that support the city, and promote meaningful travel instead of basic sightseeing. A secondary objective is to remain useful and accessible for budget and leisure travellers, although cultural travellers remain its main audience.
+
+
+Key Audience(s):
+Luxury travellers: want comfort, stays in heritage hotels and beautiful palaces to visit, the expected depth of engagement might be lower.
+Budget travellers: careful with money and planning, choosing affordable stays, free attractions and local food.
+Cultural travellers (main focus): want to learn about Jaipur, not just photograph it; interested in its history, local stories and craftsmanship.
+The site will be out there to serve for all three groups, however keeping its focus on third, the most.
+
+
+Provisional Site Structure:
+Home: Introduction to the website and its main idea "Beyond The Postcard", with links to all other pages. 
+Destinations: Famous tourist places like Amber Fort, Hawa Mahal, City Palace, Jantar Mantar, Jal Mahal and Nahargarh Fort, each paired up with a “Behind The Grandeur Fact” about the labouring or the engineering involved.
+Culture: Information about folk dance, history, local crafts (block printing, blue pottery, stone carving), desert architecture (havelis, jharokhas) and heritage sites such as Jal Mahal.
+Food: As far as I have heard about Rajasthani cuisine, Dal Baati Churma is the only dish that everyone has made up a hype about and as much as I’m sure it will taste heavenly, there will also be so many other things, maybe even better like: laal maas and ghewar, along with information on local markets and desert-inspired ingredients. 
+Gallery: A collection of tourist photos, local art and community photography that shows both the famous and lesser-known sides of Jaipur. 
+Contact/Feedback Form: A form with fields for name, email, reason for contact and message. 
+
+
+Functional Specifications (Only using HTML and CSS): 
+1. The website will have a navigation bar on every page so users can easily switch between different sections. 
+2. The contact form will include fields for name, email, reason for contact and message. HTML validation such as required and type = “email”will be used. 
+3.The website will be responsive and adapt well to different screen sizes including mobiles, tablets and desktops using CSS media queries. 
+4.Accessibility features like image alt text, proper colour contrast, semantic HTML tags and keyboard-friendly forms will be included to make the website easier to use. 
+
+
+
+Website Structure:
+
+Incredible India (incredibleindia.gov.in)
+As India's official tourism website, it covers many destinations and uses attractive images. However, the large menu and heavy visual content can make navigation difficult, especially on smaller screens. The website is generally responsive, but some image-heavy sections take longer to load. Alt text is available on many important images, although its usage is not consistent throughout the site.
+Lonely Planet – lonelyplanet.com/india/rajasthan/jaipur
+This website offers detailed and well-written articles with a clear layout. It is easy to read and navigate, making it useful for travellers looking for information. However, advertisements and booking links can sometimes distract users from the main content. The website works well overall, though it is not fully optimised for very small screens.
+Rajasthan Tourism – tourism.rajasthan.gov.in
+As the official tourism website of Rajasthan, it provides useful accessibility features such as high-contrast mode, text resizing and screen-reader support. The design remains mostly consistent across pages and the site is easy to use. However, some sections look slightly outdated and page loading speed may vary.
+
+
+References
+https://www.incredibleindia.gov.in
+https://www.lonelyplanet.com/india/rajasthan/jaipur
+https://www.tourism.rajasthan.gov.in
+https://ich.unesco.org/en/RL/kalbelia-folk-songs-and-dances-of-rajasthan-00340
+https://www.unwto.org/tourism-and-culture
+
+
