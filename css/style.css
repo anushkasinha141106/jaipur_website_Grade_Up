@@ -1,0 +1,252 @@
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* Color palette::variables. */
+:root {
+  --primary-color:#D96C5C;
+  --secondary-color:#E0A22E;
+  --accent-color:#7A1F2B;
+  --bg-color:#FDF6EC;
+  --text-color:#2E2A26;
+  --border-color:#E8D9C5;
+}
+
+body {
+  font-family:Georgia, 'Times New Roman', serif;
+  background-color:var(--bg-color);
+  color:var(--text-color);
+  line-height:1.6;
+}
+
+header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:1rem 2rem;
+  background-color:var(--primary-color);
+}
+
+.logo {
+  font-size:1.5rem;
+  font-weight:bold;
+  color:white;
+}
+
+nav ul {
+  display:flex;
+  list-style:none;
+  gap:1.5rem;
+}
+
+nav a {
+  text-decoration:none;
+  color:white;
+  font-weight:500;
+}
+
+nav a:hover {
+  color:var(--secondary-color);
+}
+
+nav a.active {
+  border-bottom:2px solid white;
+}
+
+footer {
+  background-color:var(--accent-color);
+  color:white;
+  text-align:center;
+  padding:1.5rem;
+  font-size:0.9rem;
+}
+
+footer a {
+  color: var(--secondary-color);
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+}
+
+.intro {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+/* Subpage intros (Destinations, Culture, Food, Gallery, Contact headers) */
+.page-intro {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+.page-intro h1 {
+  font-size: 2rem;
+  color: var(--accent-color);
+  margin-bottom: 0.75rem;
+}
+
+/* Card grid - reused by Home's highlights AND Destinations/Food's card-grid */
+.highlights,
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.highlight-card,
+.card {
+  background-color: white;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.highlight-card {
+  text-align: center;
+}
+
+.card .fact {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--accent-color);
+}
+
+/* Culture page content blocks */
+.content-block {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 1rem 1.5rem;
+}
+
+.content-block h2 {
+  color: var(--accent-color);
+  margin-bottom: 0.5rem;
+}
+
+/* Gallery grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.gallery-grid figcaption {
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+/* Contact form */
+form {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 0 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+  padding: 0.6rem;
+  margin-top: 0.3rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+form button {
+  margin-top: 1.5rem;
+  padding: 0.7rem;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: var(--accent-color);
+}
+
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .hero {
+    padding: 3rem 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.75rem;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero p,
+  .page-intro p {
+    font-size: 0.95rem;
+  }
+
+  .highlights,
+  .card-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-intro h1 {
+    font-size: 1.6rem;
+  }
+}
